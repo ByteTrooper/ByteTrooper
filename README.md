@@ -11,7 +11,7 @@
 <br/>
 <br/>
 
-- 🙌 I'm currently working as: **Junior Software Developer at RandowmWalks AI **
+- 🙌 I'm currently working as: **AI Engineer at Nouveau Labs (voice & chat AI agents)**
 
 <br/><br/>
 
@@ -20,7 +20,7 @@
 </div>
 <br/>
 
-- 🌱 I’m currently learning: **Git | LLMs | Advanced SQL | Advanced Python |**
+- 🌱 I’m currently learning: **LangGraph | Voice AI | Kubernetes | LLM Evals**
 
 
 <div align="center">
