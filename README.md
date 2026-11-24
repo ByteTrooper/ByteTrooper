@@ -22,6 +22,8 @@
 
 - 🌱 I’m currently learning: **LangGraph | Voice AI | Kubernetes | LLM Evals**
 
+- 🔭 Recent projects: [langgraph-voice-agent-demo](https://github.com/ByteTrooper/langgraph-voice-agent-demo) | [llm-tool-calling-eval](https://github.com/ByteTrooper/llm-tool-calling-eval) | [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server)
+
 
 <div align="center">
 <img src="https://github.com/raghavk16/raghavk16/blob/master/giphy.webp" alt="eatsleepcode" width="250" height="250" />
