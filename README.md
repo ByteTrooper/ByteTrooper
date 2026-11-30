@@ -1,56 +1,18 @@
-<div align="center">
-<img src="https://github.com/raghavk16/raghavk16/blob/master/octo.gif" alt="GitHub Logo" width="150" height="150" />
-</div>
+# Hi, I'm Harshith
 
-# Welcome To My GitHub Profile !
+AI engineer in Bengaluru, building production voice and chat agents: LangGraph orchestration, real-time STT-LLM-TTS, tool calling, RAG, evals and AWS/Kubernetes deployments.
 
-<br/>
-<div align="center">
-<!-- <img src="https://github.com/raghavk16/raghavk16/blob/master/screen.gif" alt="Raghav Khullar Typer" /> -->
-</div>
-<br/>
-<br/>
+## Projects
 
-- 🙌 I'm currently working as: **AI Engineer at Nouveau Labs (voice & chat AI agents)**
+- [live-hindi-english-stt](https://github.com/ByteTrooper/live-hindi-english-stt): real-time Hindi + English speech-to-text web app (FastAPI, WebSocket, faster-whisper on CPU) with a transcript dashboard.
+- [langgraph-voice-agent-demo](https://github.com/ByteTrooper/langgraph-voice-agent-demo): a voice-agent turn loop as a LangGraph graph with guardrails, slot filling and replies in English, Hindi and Telugu.
+- [llm-tool-calling-eval](https://github.com/ByteTrooper/llm-tool-calling-eval): a dependency-free harness that scores whether an LLM calls the right tool with the right arguments on multilingual turns.
+- [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
 
-<br/><br/>
+## Stack
 
-<div align="center">
-<img src="https://github.com/raghavk16/raghavk16/blob/master/coderman.gif" alt="Coder" width="400" height="250" />
-</div>
-<br/>
+Python, FastAPI, LangGraph, MCP, RAG, Redis, PostgreSQL, Docker, Kubernetes, AWS.
 
-- 🌱 I’m currently learning: **LangGraph | Voice AI | Kubernetes | LLM Evals**
+## Contact
 
-- 🔭 Recent projects: [langgraph-voice-agent-demo](https://github.com/ByteTrooper/langgraph-voice-agent-demo) | [llm-tool-calling-eval](https://github.com/ByteTrooper/llm-tool-calling-eval) | [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server)
-
-
-<div align="center">
-<img src="https://github.com/raghavk16/raghavk16/blob/master/giphy.webp" alt="eatsleepcode" width="250" height="250" />
-</div>
-
-- 👯 I’m looking to collaborate on: **Developing new and intriguing open-source projects, with the community, for the community**
-
-- 💬 Ask me about: **Science & Technology | Films and Photography | Art | Travel |**
-
-- 🤓 Active User at: **LinkedIn**
-
-- 📫 How to reach me:
-
-    * [**Drop a Mail**](mailto:harshithchowtapalli@gmail.com)
-
-    * [**Connect via LinkedIn**](www.linkedin.com/in/krishna-harshith-a4a11120a)
-    
-<div align="center">
-<img src="https://github.com/raghavk16/raghavk16/blob/master/connected.gif" alt="Raghav Khullar" width="350" height="200" />
-</div>
-
-- 😄 Pronouns: **He/Him**
-
-- ⚡ Fun Facts: 
-
-    * *Besides programming, I try to make short films with my friends, it always gives me joy to make films with them, even if they turn up to be bad. I also loveeee to paint and sketch, been part of my colleges club, which was fun.*
-
-    * *You know you're a programmer when you spend a day to find the problem, and then fix it with one line of code.*
-    
-    * *If you're still reading, why not follow me ?? Let's Connect !!*
+[LinkedIn](https://www.linkedin.com/in/krishna-harshith-a4a11120a) · [Email](mailto:harshithchowtapalli@gmail.com)
