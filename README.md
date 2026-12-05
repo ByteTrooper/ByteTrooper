@@ -1,17 +1,29 @@
 # Hi, I'm Harshith
 
-AI engineer in Bengaluru, building production voice and chat agents: LangGraph orchestration, real-time STT-LLM-TTS, tool calling, RAG, evals and AWS/Kubernetes deployments.
+AI engineer in Bengaluru (from Hyderabad), building voice and chat agents: LangGraph orchestration, real-time STT-LLM-TTS, tool calling, MCP, RAG and evals. Portfolio: https://bytetrooper.github.io/portfolio/
 
 ## Projects
 
+Open-source demos below are original, runnable and use synthetic data.
+
+### Voice agents
 - [local-hindi-voice-bot](https://github.com/ByteTrooper/local-hindi-voice-bot): a fully local English/Hindi Pipecat voice bot (faster-whisper, Qwen2.5-3B tool calling, Kokoro and Piper TTS) with a scripted eval sweep and a written root-cause of a Hindi-after-tool-call failure.
-- [voice-agent-evalkit](https://github.com/ByteTrooper/voice-agent-evalkit): scripted multi-turn evals for tool-calling voice agents with tool-call and reply checks, WER and latency percentiles; runs offline against a mock agent.
-- [indic-voice-text](https://github.com/ByteTrooper/indic-voice-text): Hindi/English text normalisation for TTS (numbers, rupees, times, phone numbers) and script segmentation.
-- [bargein-detector](https://github.com/ByteTrooper/bargein-detector): streaming energy VAD for barge-in and end-of-turn, with a reproducible synthetic benchmark that also shows where it fails.
 - [live-hindi-english-stt](https://github.com/ByteTrooper/live-hindi-english-stt): real-time Hindi + English speech-to-text web app (FastAPI, WebSocket, faster-whisper on CPU) with a transcript dashboard.
 - [langgraph-voice-agent-demo](https://github.com/ByteTrooper/langgraph-voice-agent-demo): a voice-agent turn loop as a LangGraph graph with guardrails, slot filling and replies in English, Hindi and Telugu.
+- [bargein-detector](https://github.com/ByteTrooper/bargein-detector): streaming energy VAD for barge-in and end-of-turn, with a reproducible synthetic benchmark that also shows where it fails.
+- [indic-voice-text](https://github.com/ByteTrooper/indic-voice-text): Hindi/English text normalisation for TTS (numbers, rupees, times, phone numbers) and script segmentation.
+
+### Evals and tooling
+- [voice-agent-evalkit](https://github.com/ByteTrooper/voice-agent-evalkit): scripted multi-turn evals for tool-calling voice agents with tool-call and reply checks, WER and latency percentiles; runs offline against a mock agent.
 - [llm-tool-calling-eval](https://github.com/ByteTrooper/llm-tool-calling-eval): a dependency-free harness that scores whether an LLM calls the right tool with the right arguments on multilingual turns.
+- [rag-eval-harness](https://github.com/ByteTrooper/rag-eval-harness): BM25 retriever with recall@k, MRR and a grounding score for checking retrieval changes.
+- [langgraph-agent-observability](https://github.com/ByteTrooper/langgraph-agent-observability): per-node latency, token and cost tracing for LangGraph agent graphs.
+- [indic-asr-bench](https://github.com/ByteTrooper/indic-asr-bench): WER, CER and real-time factor scoring for Hindi, Telugu and English speech-to-text.
+
+### Services and protocols
 - [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
+- [mcp-tools-suite](https://github.com/ByteTrooper/mcp-tools-suite): an MCP server with four tools plus a client example and a full stdio round-trip test.
+- [fastapi-agent-service](https://github.com/ByteTrooper/fastapi-agent-service): a FastAPI chat-agent service skeleton with Redis session memory, Docker, Compose, Kubernetes manifests and a load test.
 
 ## Stack
 
