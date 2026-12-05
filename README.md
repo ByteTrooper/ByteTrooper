@@ -20,6 +20,7 @@ Open-source demos below are original, runnable and use synthetic data.
 - [rag-eval-harness](https://github.com/ByteTrooper/rag-eval-harness): BM25 retriever with recall@k, MRR and a grounding score for checking retrieval changes.
 - [langgraph-agent-observability](https://github.com/ByteTrooper/langgraph-agent-observability): per-node latency, token and cost tracing for LangGraph agent graphs.
 - [indic-asr-bench](https://github.com/ByteTrooper/indic-asr-bench): WER, CER and real-time factor scoring for Hindi, Telugu and English speech-to-text.
+- [llm-fallback-router](https://github.com/ByteTrooper/llm-fallback-router): ordered LLM provider failover with per-provider circuit breakers and a latency budget, tested with fake providers and a fake clock.
 
 ### Services and protocols
 - [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
