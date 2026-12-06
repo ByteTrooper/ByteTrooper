@@ -23,6 +23,7 @@ Open-source demos below are original, runnable and use synthetic data.
 - [llm-fallback-router](https://github.com/ByteTrooper/llm-fallback-router): ordered LLM provider failover with per-provider circuit breakers and a latency budget, tested with fake providers and a fake clock.
 - [prompt-regression-snapshots](https://github.com/ByteTrooper/prompt-regression-snapshots): golden-snapshot regression checks for LLM replies, with masks for volatile ids, similarity thresholds, number tolerance and required or forbidden phrases.
 - [conversation-memory-window](https://github.com/ByteTrooper/conversation-memory-window): a token-budgeted conversation window for LLM agents with pinned messages, tool-call-safe trimming and an optional summary slot.
+- [transcript-pii-redactor](https://github.com/ByteTrooper/transcript-pii-redactor): rule-based PII masking for call transcripts: Indian mobile numbers, Aadhaar (Verhoeff), PAN, IFSC, cards (Luhn), email and digits spoken word by word.
 
 ### Services and protocols
 - [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
