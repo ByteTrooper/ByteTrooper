@@ -22,6 +22,7 @@ Open-source demos below are original, runnable and use synthetic data.
 - [indic-asr-bench](https://github.com/ByteTrooper/indic-asr-bench): WER, CER and real-time factor scoring for Hindi, Telugu and English speech-to-text.
 - [llm-fallback-router](https://github.com/ByteTrooper/llm-fallback-router): ordered LLM provider failover with per-provider circuit breakers and a latency budget, tested with fake providers and a fake clock.
 - [prompt-regression-snapshots](https://github.com/ByteTrooper/prompt-regression-snapshots): golden-snapshot regression checks for LLM replies, with masks for volatile ids, similarity thresholds, number tolerance and required or forbidden phrases.
+- [conversation-memory-window](https://github.com/ByteTrooper/conversation-memory-window): a token-budgeted conversation window for LLM agents with pinned messages, tool-call-safe trimming and an optional summary slot.
 
 ### Services and protocols
 - [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
