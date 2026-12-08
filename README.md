@@ -25,6 +25,7 @@ Open-source demos below are original, runnable and use synthetic data.
 - [conversation-memory-window](https://github.com/ByteTrooper/conversation-memory-window): a token-budgeted conversation window for LLM agents with pinned messages, tool-call-safe trimming and an optional summary slot.
 - [transcript-pii-redactor](https://github.com/ByteTrooper/transcript-pii-redactor): rule-based PII masking for call transcripts: Indian mobile numbers, Aadhaar (Verhoeff), PAN, IFSC, cards (Luhn), email and digits spoken word by word.
 - [streaming-tool-call-parser](https://github.com/ByteTrooper/streaming-tool-call-parser): reads streamed LLM tool-call arguments as they arrive and tells you the moment each argument is complete, so a voice agent can act before the closing brace.
+- [latency-budget-tracker](https://github.com/ByteTrooper/latency-budget-tracker): per-stage latency budgets for voice and LLM agent pipelines, with p50/p95 overrun reports and a synthetic-turns demo CLI.
 
 ### Services and protocols
 - [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
