@@ -13,6 +13,7 @@ Open-source demos below are original, runnable and use synthetic data.
 - [bargein-detector](https://github.com/ByteTrooper/bargein-detector): streaming energy VAD for barge-in and end-of-turn, with a reproducible synthetic benchmark that also shows where it fails.
 - [indic-voice-text](https://github.com/ByteTrooper/indic-voice-text): Hindi/English text normalisation for TTS (numbers, rupees, times, phone numbers) and script segmentation.
 - [stream-tts-chunker](https://github.com/ByteTrooper/stream-tts-chunker): turns streaming LLM tokens into speakable TTS chunks, with Hindi danda handling, abbreviation-safe sentence splits and an early first chunk for lower time to first audio.
+- [asr-confidence-router](https://github.com/ByteTrooper/asr-confidence-router): routes an ASR hypothesis to accept, confirm or reprompt from word-level confidences, with strict words, low-confidence spans and threshold calibration.
 
 ### Evals and tooling
 - [voice-agent-evalkit](https://github.com/ByteTrooper/voice-agent-evalkit): scripted multi-turn evals for tool-calling voice agents with tool-call and reply checks, WER and latency percentiles; runs offline against a mock agent.
