@@ -29,6 +29,7 @@ Open-source demos below are original, runnable and use synthetic data.
 - [streaming-tool-call-parser](https://github.com/ByteTrooper/streaming-tool-call-parser): reads streamed LLM tool-call arguments as they arrive and tells you the moment each argument is complete, so a voice agent can act before the closing brace.
 - [latency-budget-tracker](https://github.com/ByteTrooper/latency-budget-tracker): per-stage latency budgets for voice and LLM agent pipelines, with p50/p95 overrun reports and a synthetic-turns demo CLI.
 - [idempotent-tool-executor](https://github.com/ByteTrooper/idempotent-tool-executor): at-most-once tool execution per idempotency key, with single-flight de-duplication of concurrent calls, retries with exponential backoff and a TTL result cache.
+- [tool-policy-guard](https://github.com/ByteTrooper/tool-policy-guard): declarative allow/deny policy for agent tool calls, with argument validators, per-session rate limits and an audit log, denying any tool the policy does not name.
 
 ### Services and protocols
 - [mcp-notes-server](https://github.com/ByteTrooper/mcp-notes-server): a Model Context Protocol notes server in the standard library only, to show what MCP looks like on the wire.
