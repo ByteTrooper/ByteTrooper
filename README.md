@@ -41,6 +41,11 @@ Open-source demos below are original, runnable and use synthetic data.
 
 Python, FastAPI, LangGraph, MCP, RAG, Redis, PostgreSQL, Docker, Kubernetes, AWS.
 
+## Certifications
+
+- [Bangalore Hackathon: Beyond Tool Calling with MCP](https://github.com/ByteTrooper/ByteTrooper/blob/main/certificates/Certificate_Krishna_Harshith.pdf): certificate of participation, Hackmamba x KNOTiC at Quad AI, Bengaluru, 10 December 2026.
+- [Bolo & Build](https://github.com/ByteTrooper/ByteTrooper/blob/main/certificates/Bolo_and_Build_Certificate_Krishna_Harshith.pdf): certificate of participation, RepoRally x Wispr Flow voice-build challenge, 14 December 2026.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/krishna-harshith-a4a11120a) · [Email](mailto:harshithchowtapalli@gmail.com)
